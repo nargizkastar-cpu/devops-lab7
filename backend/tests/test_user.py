@@ -99,3 +99,4 @@ def test_get_users(client):
     response = client.get(f"{BASE}/")
     assert response.status_code == 200
     assert response.json()[0]["id"] == 1
+def test_demo(): assert False
