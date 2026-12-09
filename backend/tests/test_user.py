@@ -17,7 +17,8 @@ for key, value in {
 from user_backend.__main__ import app
 from user_backend.models.base import Base
 from user_backend.models.user import User
-import user_backend.routers.user as user_routes
+import importlib
+user_routes = importlib.import-module("user_backend.routers.user")
 
 
 @pytest.fixture
